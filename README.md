@@ -28,8 +28,8 @@ This system:
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/rag-api.git
-cd rag-api
+git clone https://github.com/Sanjay-Program/Finserv-Doc-Query-Engine.git
+cd Finserv-Doc-Query-Engine
 ```
 ## Set environment variables in .env file
 Create a .env file in the root folder:
@@ -39,5 +39,4 @@ GROQ_API_KEY=your_groq_api_key_here
 VALID_TOKEN=optional_custom_token
 ```
 VALID_TOKEN: Bearer token for API authentication (optional, default provided in code)
-git clone https://github.com/your-username/rag-api.git
-cd rag-api
+
